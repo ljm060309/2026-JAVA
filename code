@@ -1,0 +1,12 @@
+import java.util.spi.CurrencyNameProvider;
+
+public class main {
+    public static void main() {
+        Customer customer1 = new Customer();
+        customer1.print();
+        
+        Customer customer2 = new Customer();
+        cusyomer2.print();
+        
+    }
+}
