@@ -10,3 +10,18 @@ public class main {
         
     }
 }
+
+public class Barista extends{
+    private int coffeeBeans;
+    private int milk;
+    private String currentOrderInfo;
+
+
+    public int getCoffeePrice() {
+        return 0;
+    }
+
+    public String takeOrder(String menuName, int price) {
+        return menuName;
+    }
+}
